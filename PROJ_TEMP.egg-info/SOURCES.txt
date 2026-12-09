@@ -1,0 +1,8 @@
+README.md
+setup.py
+PROJ_TEMP.egg-info/PKG-INFO
+PROJ_TEMP.egg-info/SOURCES.txt
+PROJ_TEMP.egg-info/dependency_links.txt
+PROJ_TEMP.egg-info/requires.txt
+PROJ_TEMP.egg-info/top_level.txt
+src/__init__.py
